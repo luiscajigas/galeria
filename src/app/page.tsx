@@ -9,7 +9,7 @@ import {
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-gray-100 p-8 md:p-12">
+    <main className="min-h-screen bg-gray-300 p-8 md:p-12">
       <div className="grid max-w-7xl mx-auto grid-cols-1 lg:grid-cols-4 gap-x-10 gap-y-12">
 
         <article className="lg:col-span-3 bg-white rounded-2xl shadow-md overflow-hidden max-w-[850px]">
@@ -17,9 +17,9 @@ export default function Home() {
             <Image
               src="/images/lampara.jpg"
               alt="Lamp"
-              width={640}
+              width={840}
               height={380}
-              className="rounded-2xl object-cover w-100 h-85 ml-3 mt-10"
+              className="rounded-2xl object-cover w-100 h-96 ml-3 mt-3"
             />
             <div className="flex flex-col p-6 mt-10">
               <h2 className="text-2xl font-semibold text-black leading-snug max-w-[300px]">
@@ -134,13 +134,13 @@ export default function Home() {
           </div>
         </section>
 
-        <article className="lg:col-span-1 lg:col-start-4 lg:row-start-2 flex items-center bg-white rounded-2xl shadow-md overflow-hidden h-[155px] max-w-[310px] pl-5 pt-5 pb-5 lg:-ml-35">
+        <article className="lg:col-span-1 lg:col-start-4 lg:row-start-2 flex items-center bg-white rounded-2xl shadow-md overflow-hidden h-[155px] max-w-[309px] pl-2 pt-2 pb-2 lg:-ml-35">
           <Image
             src="/images/edificios.jpg"
             alt="Short film thumbnail"
             width={160}
             height={120}
-            className="rounded-lg w-40 h-30 object-cover"
+            className="rounded-lg w-40 h-35 object-cover"
           />
           <div className="flex flex-col justify-center flex-4 ml-4">
             <div className="flex items-start">
